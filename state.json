@@ -110,16 +110,16 @@
   "total": 105,
   "remaining": 0,
   "schedule": {
-    "date": "2026-12-07",
+    "date": "2026-12-08",
     "slots": [
       {
-        "h": 9,
-        "m": 23,
+        "h": 3,
+        "m": 6,
         "done": false
       },
       {
         "h": 15,
-        "m": 8,
+        "m": 3,
         "done": false
       }
     ]
